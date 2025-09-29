@@ -1,0 +1,19 @@
+meta {
+  name: New HTTP Request
+  type: http
+  seq: 1
+}
+
+get {
+  url: http://localhost:8000/api/todos
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+      "title": "Build MERN Todo",
+      "description": "Wire backend CRUD",
+      "priority": "high"
+  }
+}
